@@ -1,9 +1,7 @@
-# PeksanDatBe Backend (kısa rehber)
+# Hammadde-BE (Backend)
 
 ## Kurulum
 - Gereksinim: .NET 7 SDK, SQL Server erişimi, Netsis bilgileri.
-- `WebAPI/appsettings.Template.json` dosyasını kopyalayın ve `appsettings.{Environment}.json` adıyla gerçek bağlantı/Netsis/OneSignal bilgileriyle doldurun. Bu dosyaları git’e eklemeyin.
-- Gerekirse `ASPNETCORE_ENVIRONMENT` değeri: `Development` / `Staging` / `Production`.
 
 ## Çalıştırma (lokal)
 ```bash
@@ -18,7 +16,6 @@ dotnet run --launch-profile "Dev_Development"
 cd WebAPI
 dotnet publish -c Release -o ../publish
 ```
-`publish` klasörünü IIS/servise kopyalayın; ortam değişkeni hangi appsettings dosyasının okunacağını belirler.
 
 ## Notlar
 - `appsettings*.json`, `launchSettings.json` ve `publish/` git’te ignore edilir; sırları repoya koymayın.
